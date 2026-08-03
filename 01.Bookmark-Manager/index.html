@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark Manager</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <div class="max-w-xl mx-auto mt-10 bg-white p-6 rounded shadow">
+
+        <h1 class="text-3xl font-bold mb-6">
+            Bookmark Manager
+        </h1>
+
+        <!-- Title -->
+        <input
+            id="title"
+            type="text"
+            placeholder="Website Title"
+            class="w-full border p-2 rounded mb-4"
+        >
+
+        <input
+            id="url"
+            type="text"
+            placeholder="https://example.com"
+            class="w-full border p-2 rounded mb-4"
+        >
+
+        <button
+            id="saveBtn"
+            class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+        >
+            Save Bookmark
+        </button>
+
+        <hr class="my-6">
+
+        <h2 class="text-xl font-semibold mb-4">
+            Saved Bookmarks
+        </h2>
+
+        <ul id="bookmarkList" class="space-y-2">
+
+        </ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
