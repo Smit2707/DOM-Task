@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <div class="max-w-3xl mx-auto mt-10 bg-white p-6 rounded shadow">
+
+        <h1 class="text-3xl font-bold mb-6">
+            Comment System
+        </h1>
+
+        <input
+            id="commentInput"
+            type="text"
+            placeholder="Write a comment..."
+            class="w-full border p-2 rounded mb-4"
+        >
+
+        <button
+            id="addCommentBtn"
+            class="bg-blue-600 text-white px-4 py-2 rounded"
+        >
+            Add Comment
+        </button>
+
+        <div
+            id="commentList"
+            class="mt-8 space-y-4"
+        ></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
