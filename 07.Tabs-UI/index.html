@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <div class="max-w-2xl mx-auto mt-10 bg-white p-6 rounded shadow">
+
+        <h1 class="text-3xl font-bold mb-6">
+            Tabs UI
+        </h1>
+
+        <div class="flex gap-3 mb-6">
+
+            <button
+                class="tabBtn bg-blue-600 text-white px-4 py-2 rounded"
+                data-tab="about"
+            >
+                About
+            </button>
+
+            <button
+                class="tabBtn bg-gray-300 px-4 py-2 rounded"
+                data-tab="projects"
+            >
+                Projects
+            </button>
+
+            <button
+                class="tabBtn bg-gray-300 px-4 py-2 rounded"
+                data-tab="contact"
+            >
+                Contact
+            </button>
+
+        </div>
+
+        <div
+            id="content"
+            class="border p-4 rounded"
+        ></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
